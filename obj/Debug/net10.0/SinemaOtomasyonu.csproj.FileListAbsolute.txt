@@ -1,0 +1,14 @@
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/bin/Debug/net10.0/SinemaOtomasyonu
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/bin/Debug/net10.0/SinemaOtomasyonu.deps.json
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/bin/Debug/net10.0/SinemaOtomasyonu.runtimeconfig.json
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/bin/Debug/net10.0/SinemaOtomasyonu.dll
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/bin/Debug/net10.0/SinemaOtomasyonu.pdb
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/obj/Debug/net10.0/SinemaOtomasyonu.GeneratedMSBuildEditorConfig.editorconfig
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/obj/Debug/net10.0/SinemaOtomasyonu.AssemblyInfoInputs.cache
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/obj/Debug/net10.0/SinemaOtomasyonu.AssemblyInfo.cs
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/obj/Debug/net10.0/SinemaOtomasyonu.csproj.CoreCompileInputs.cache
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/obj/Debug/net10.0/SinemaOtomasyonu.dll
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/obj/Debug/net10.0/refint/SinemaOtomasyonu.dll
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/obj/Debug/net10.0/SinemaOtomasyonu.pdb
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/obj/Debug/net10.0/SinemaOtomasyonu.genruntimeconfig.cache
+/Users/daghan/Desktop/ptg/SinemaOtomasyonu/SinemaOtomasyonu/obj/Debug/net10.0/ref/SinemaOtomasyonu.dll
